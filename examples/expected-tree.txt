@@ -1,0 +1,10 @@
+navigation "Account"
+  list
+    listitem
+      link "Help"
+main
+  heading "Sign in"
+  textbox "Email address"
+  checkbox "Keep me signed in"
+  img "Example Shop"
+  button "Sign in"
